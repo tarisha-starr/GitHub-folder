@@ -11,7 +11,7 @@ piece of work.
 | Brand | Who it's for | Website | Facebook | Instagram |
 |---|---|---|---|---|
 | **Sexual Empowerment for Women (SERW)**, also "A Radiant Woman" in Notion | women over 40 | sexualempowermentforwomen.com | SERW page (Radiant Women Club) + group | @tarishatourok |
-| **Couples Therapy** (Couples Therapy & Retreats) | couples, both partners | couplestherapy.co.nz, tarisha@couplestherapy.co.nz | facebook.com/CouplesTherapyandRetreats | new account being set up (Dec 2026); until it is connected, couples posts go to @tarishatourok |
+| **Couples Therapy** (Couples Therapy & Retreats) | couples, both partners | couplestherapy.co.nz, tarisha@couplestherapy.co.nz | facebook.com/CouplesTherapyandRetreats | @couples_therapy_retreats (created 8 Dec 2026). Couples posts switch to it automatically once the `COUPLES_IG_ACCESS_TOKEN` and `COUPLES_IG_USER_ID` secrets are set in serw-podcast-autopost; until then they go to @tarishatourok |
 
 **"The Love Adventure" is retired. Never use that name or theloveadventure.com
 again.** Everything couples is "Couples Therapy" and couplestherapy.co.nz. Couples visuals use
