@@ -1,4 +1,4 @@
-# site/ — couplestherapy.co.nz homepage
+# site/ — Couples Therapy homepage
 
 A single self-contained homepage design for couplestherapy.co.nz, built to the
 brand guidelines held in Notion under **Assets & Ops → Website Build →
@@ -61,4 +61,5 @@ stats band labels.
 
 Needs doing before publication: embed the Fluent Forms block in the `#form`
 slot, supply `images/therapy-hero.jpg` and `images/tarisha.jpg`, and decide
-nothing else. The contact address is tarisha@couplestherapy.co.nz.
+nothing else. The contact address is now tarisha@couplestherapy.co.nz,
+which needs to exist before the page goes live.

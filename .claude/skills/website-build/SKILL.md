@@ -5,7 +5,7 @@ description: Build, redesign, or improve web pages for Tarisha's sites, above al
 
 # Website build
 
-Pages for couplestherapy.co.nz (Tarisha's couples therapy practice) and the older Radiant Woman properties. The Love Adventure brand is retired: never use its name, domain or email on new work. The point
+Pages for Couples Therapy and the older Radiant Woman properties. The point
 of this skill is that a good-looking page is not enough: the brand has written
 rules, the voice has banned words, and the finished page has to survive being
 pasted into WordPress. Getting any of those wrong makes the work unusable even
@@ -16,14 +16,14 @@ when the design is strong.
 The source of truth is Notion, not the repo and not the logo files. Fetch it
 first, every time:
 
-**Assets & Ops → Website Build** (the Notion pages still carry the old theloveadventure.com title; the live site is couplestherapy.co.nz)
+**Assets & Ops → Website Build, couplestherapy.co.nz**
 - `1. Brand Guidelines` — palette, typography, photography, voice
 - `2. Site Architecture` — sitemap, nav, footer, redirects
 - `3. Kadence Build Directions` — which starter template each page uses
 - `Build Progress Checklist` — what is already done, and the milestone gates
-- `The Love Adventure, Brand Story` — positioning notes (old name, use the content, never the name)
+- `Couples Therapy, Brand Story` — the three streams and the positioning
 
-Search Notion for "Website Build" to find them. Contact email for every page: tarisha@couplestherapy.co.nz.
+Search Notion for "Website Build couplestherapy.co.nz" to find them.
 
 This matters more than it sounds. The logo files in `images/brand/` are plum
 and gold, left over from the old Sexual Empowerment for Women brand. The live
