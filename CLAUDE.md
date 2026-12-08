@@ -14,7 +14,9 @@ piece of work.
 | **Couples Therapy** (Couples Therapy & Retreats) | couples, both partners | couplestherapy.co.nz, tarisha@couplestherapy.co.nz | facebook.com/CouplesTherapyandRetreats | new account being set up (Dec 2026); until it is connected, couples posts go to @tarishatourok |
 
 **"The Love Adventure" is retired. Never use that name or theloveadventure.com
-again.** Everything couples is "Couples Therapy" and couplestherapy.co.nz.
+again.** Everything couples is "Couples Therapy" and couplestherapy.co.nz. Couples visuals use
+the couplestherapy.co.nz palette: charcoal #1A1B1D, gold #B8945A, dark gold #8A6A34, cream #F5EFE3,
+ivory #FBF7EE, soft panel #F6F4F1; Marcellus headings, Lora body. Never the old pine and terracotta.
 
 ## Where posting actually runs
 

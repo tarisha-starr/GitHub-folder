@@ -37,7 +37,9 @@ const SERW = {
   },
 };
 
-// Couples Therapy & Retreats: Soft Autumn palette, Marcellus 400.
+// Couples Therapy & Retreats palette, as on couplestherapy.co.nz (Dec 2026):
+// charcoal #1A1B1D, gold #B8945A, dark gold #8A6A34, cream #F5EFE3, ivory #FBF7EE,
+// soft panel #F6F4F1. Marcellus 400. Never the old Love Adventure pine and terracotta.
 const COUPLES = {
   data: "couples_questions.json",
   out: "couples",
@@ -47,11 +49,11 @@ const COUPLES = {
   size: 86,
   footer: "line",
   themes: {
-    connection: { bg: "#1F2C1F", glow: "#2D3E2C", ink: "#F5EFE3", accent: "#C9A579", rule: "#C75D3D" },
-    conflict:   { bg: "#2D3E2C", glow: "#5D6B3F", ink: "#FBF7EE", accent: "#C9A579", rule: "#C75D3D" },
-    sex:        { bg: "#2A2520", glow: "#3A332C", ink: "#F5EFE3", accent: "#B8945A", rule: "#C75D3D" },
-    life:       { bg: "#F5EFE3", glow: "#FDFBF5", ink: "#1F2C1F", accent: "#9E4A2A", rule: "#C75D3D" },
-    repair:     { bg: "#5D6B3F", glow: "#6E7C4E", ink: "#FBF7EE", accent: "#F5EFE3", rule: "#B8945A" },
+    connection: { bg: "#1A1B1D", glow: "#2A2B2E", ink: "#F5EFE3", accent: "#B8945A", rule: "#B8945A" },
+    conflict:   { bg: "#FBF7EE", glow: "#FFFFFF", ink: "#1A1B1D", accent: "#8A6A34", rule: "#B8945A" },
+    sex:        { bg: "#141517", glow: "#26231F", ink: "#FBF7EE", accent: "#B8945A", rule: "#B8945A" },
+    life:       { bg: "#F5EFE3", glow: "#FBF7EE", ink: "#1A1B1D", accent: "#8A6A34", rule: "#B8945A" },
+    repair:     { bg: "#F6F4F1", glow: "#FFFFFF", ink: "#1A1B1D", accent: "#8A6A34", rule: "#B8945A" },
   },
 };
 

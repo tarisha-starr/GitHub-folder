@@ -87,7 +87,7 @@ Zap can send it to the right account:
 | brand | questions | cards | look |
 |---|---|---|---|
 | `serw` | `content/brave_questions.json` (40, for women) | `images/questions/serw/` | burgundy, navy, gold; SEXUALEMPOWERMENTFORWOMEN.COM footer bar |
-| `couples` | `content/couples_questions.json` (40, for couples) | `images/questions/couples/` | Soft Autumn pine palette; couplestherapy.co.nz |
+| `couples` | `content/couples_questions.json` (40, for couples) | `images/questions/couples/` | Couples Therapy palette (charcoal, gold, cream); couplestherapy.co.nz |
 
 - Re-render after editing either JSON: `node automation/render_question_cards.js`
   (or `BRAND=couples node ...` for one version).
