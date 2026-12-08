@@ -56,6 +56,10 @@ Never report from one source alone. Give her links for everything she needs to r
 
 ## Content rules
 
+- **Everything is approved by Tarisha before it posts.** Queues carry an `approved` flag (or only
+  hold approved items); scripts skip anything not approved. New content goes to a Notion
+  "... to review" page first, e.g. "Couples question cards to review (40)"
+  https://app.notion.com/p/43059128143081578acae4d3589a7435
 - Goal: at least 2 posts a day per brand, sometimes 3, with plenty of reels.
 - **Nothing reposts word for word.** A repeat gets a new opening line, a new question
   or a new card. Check `posting_status.py` for captions that open the same way.
