@@ -142,6 +142,10 @@ def main() -> int:
         if n >= len(questions):
             print(f"All {len(questions)} {brand} question cards have been posted. Skipping.")
             continue
+        if not questions[n].get("approved"):
+            # Nothing posts until Tarisha has approved it (Notion review page, 8 Dec 2026).
+            print(f"{brand} question card #{questions[n]['id']} is not approved yet. Skipping.")
+            continue
         payload = build_payload(brand, questions[n], raw_base or "https://example.invalid")
         if not webhook_url or not raw_base:
             print("ZAPIER_WEBHOOK_URL and IMAGE_RAW_BASE must be set. Payload would be:")

@@ -69,6 +69,10 @@ def main() -> int:
         print(f"All {len(reels)} reels have been posted. Skipping.")
         return 0
     reel = reels[n]
+    if not reel.get("approved"):
+        # Nothing posts until Tarisha has approved it (Notion review page, 8 Dec 2026).
+        print(f"Reel {reel.get('id', n + 1)} is not approved yet. Skipping.")
+        return 0
 
     webhook_url = os.environ.get("ZAPIER_WEBHOOK_URL")
     raw_base = os.environ.get("IMAGE_RAW_BASE", "").rstrip("/")

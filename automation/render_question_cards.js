@@ -37,21 +37,24 @@ const SERW = {
   },
 };
 
-// The Love Adventure (couples therapy): Soft Autumn palette, Marcellus 400.
+// Couples Therapy & Retreats palette, as on couplestherapy.co.nz (Dec 2026):
+// charcoal #1A1B1D, gold #B8945A, dark gold #8A6A34, cream #F5EFE3, ivory #FBF7EE,
+// soft panel #F6F4F1. Marcellus 400. Never the old Love Adventure pine and terracotta.
 const COUPLES = {
   data: "couples_questions.json",
   out: "couples",
-  site: "theloveadventure.com",
+  site: "couplestherapy.co.nz",
   font: '"Marcellus",Georgia,serif',
   weight: 400,
   size: 86,
-  footer: "line",
+  footer: "plain",
+  // Three website colours, swapped around so the feed has variety. Each card is one solid colour.
   themes: {
-    connection: { bg: "#1F2C1F", glow: "#2D3E2C", ink: "#F5EFE3", accent: "#C9A579", rule: "#C75D3D" },
-    conflict:   { bg: "#2D3E2C", glow: "#5D6B3F", ink: "#FBF7EE", accent: "#C9A579", rule: "#C75D3D" },
-    sex:        { bg: "#2A2520", glow: "#3A332C", ink: "#F5EFE3", accent: "#B8945A", rule: "#C75D3D" },
-    life:       { bg: "#F5EFE3", glow: "#FDFBF5", ink: "#1F2C1F", accent: "#9E4A2A", rule: "#C75D3D" },
-    repair:     { bg: "#5D6B3F", glow: "#6E7C4E", ink: "#FBF7EE", accent: "#F5EFE3", rule: "#B8945A" },
+    connection: { bg: "#1A1B1D", glow: "#1A1B1D", ink: "#F5EFE3", accent: "#B8945A" },
+    conflict:   { bg: "#B8945A", glow: "#B8945A", ink: "#1A1B1D", accent: "#F5EFE3" },
+    sex:        { bg: "#F5EFE3", glow: "#F5EFE3", ink: "#1A1B1D", accent: "#B8945A" },
+    life:       { bg: "#1A1B1D", glow: "#1A1B1D", ink: "#B8945A", accent: "#F5EFE3" },
+    repair:     { bg: "#B8945A", glow: "#B8945A", ink: "#F5EFE3", accent: "#1A1B1D" },
   },
 };
 
@@ -64,7 +67,9 @@ function html(brand, card) {
   const t = brand.themes[card.theme];
   const footer = brand.footer === "bar"
     ? `<div class="bar">${esc(brand.site)}</div>`
-    : `<div class="site"><span class="rule"></span>${esc(brand.site)}</div>`;
+    : brand.footer === "plain"
+      ? `<div class="site">${esc(brand.site)}</div>`
+      : `<div class="site"><span class="rule"></span>${esc(brand.site)}</div>`;
   const bottom = brand.footer === "bar" ? 260 : 230;
   return `<!doctype html><html><head><meta charset="utf-8">
 <link href="${FONTS}" rel="stylesheet">
