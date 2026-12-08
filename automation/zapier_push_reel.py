@@ -81,7 +81,12 @@ def main() -> int:
         if n >= len(reels):
             print(f"All {len(reels)} {brand} reels have been posted. Skipping.")
             continue
-        payload = build_payload(brand, reels[n], raw_base or "https://example.invalid")
+        reel = reels[n]
+        if not reel.get("approved"):
+            # Nothing posts until Tarisha has approved it (Notion review page, 8 Dec 2026).
+            print(f"{brand} reel {reel.get('id', n + 1)} is not approved yet. Skipping.")
+            continue
+        payload = build_payload(brand, reel, raw_base or "https://example.invalid")
         if not webhook_url or not raw_base:
             print("ZAPIER_WEBHOOK_URL and IMAGE_RAW_BASE must be set. Payload would be:")
             print(json.dumps(payload, ensure_ascii=False, indent=2))
