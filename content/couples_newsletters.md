@@ -9,7 +9,7 @@ Booking link for every button: https://tidycal.com/tarishatourok/get-the-love-yo
 
 - **The hero is her (and her partner).** Not you. It's her story.
 - **The problem has three layers:**
-  - Outside: we hardly have sex, and when we do it's tense.
+  - Outside: we're hardly ever intimate, and when we are it's tense.
   - Inside: I feel lonely, unwanted, like I'm failing.
   - Bigger truth: two people who love each other shouldn't have to live like flatmates.
 - **You're the guide.** You get it (empathy) and you've done the training (authority).
@@ -45,7 +45,7 @@ Then there's a pause, and:
 
 No, my love. It isn't.
 
-You didn't fall out of love. You fell into a pattern. One of you reaches for more closeness, more sex, more something. The other one pulls back, goes quiet, goes to bed early.
+You didn't fall out of love. You fell into a pattern. One of you reaches for more closeness, more intimacy, more something. The other one pulls back, goes quiet, goes to bed early.
 
 And both of you end up lonely in the same bed.
 
@@ -75,7 +75,7 @@ I want to show you the dance so many couples get stuck in.
 
 In Emotionally Focused Therapy (the couples work I'm trained in) we call it the cycle. It goes like this.
 
-One of you reaches. You ask for time together. You bring up the sex thing again. You say "you never..." because you're hurting and you don't know how else to say it.
+One of you reaches. You ask for time together. You bring up the intimacy thing again. You say "you never..." because you're hurting and you don't know how else to say it.
 
 The other one retreats. Goes quiet. Goes to their phone. Says "I'm tired". Hopes it'll blow over.
 
@@ -102,7 +102,7 @@ Tarisha
 ### Email 3 (Friday)
 
 **Subject:** "I'm tired" isn't the whole sentence
-**Preview:** What's actually going on when one of you avoids sex
+**Preview:** What's actually going on when one of you avoids physical intimacy
 
 Hi [First name],
 
@@ -117,7 +117,7 @@ Underneath it there's often:
 I'm touched out.
 I'm carrying resentment I haven't said out loud.
 I don't feel desired. I feel needed.
-Sex has started to feel like a test I keep failing.
+Intimacy has started to feel like a test I keep failing.
 
 So the body puts the brakes on. Before your brain even gets a vote.
 
@@ -155,7 +155,7 @@ I didn't want to hand out quick fixes. I wanted to understand why this happens t
 
 What I learned is that the emotional stuff and the bedroom stuff aren't two problems. They're the same problem.
 
-When you feel disconnected during the day, your body doesn't want to open at night. And when sex keeps going wrong at night, you feel more disconnected during the day.
+When you feel disconnected during the day, your body doesn't want to open at night. And when physical intimacy keeps going wrong at night, you feel more disconnected during the day.
 
 Lots of therapists work on one or the other. I work on both, together, because that's how couples work.
 
@@ -186,11 +186,11 @@ We talk about what's happening, what you want, and whether I'm the right person 
 Together we map your dance. The reaching, the retreating, the fear underneath. Just being understood can bring a lot of relief.
 
 **Step 3: Come back to each other.**
-We slow down the fights. We take the pressure off sex. We bring back touch that doesn't have to go anywhere. Pleasure becomes the goal, not performance.
+We slow down the fights. We take the pressure off physical intimacy. We bring back touch that doesn't have to go anywhere. Pleasure becomes the goal, not performance.
 
 What we work towards first: Shorter fights. Faster repairs. Turning toward each other in the kitchen again.
 
-That's where good sex starts. Not in the bedroom. In the kitchen.
+That's where good intimacy starts. Not in the bedroom. In the kitchen.
 
 Step one is right here:
 
@@ -294,7 +294,7 @@ Other things I hear:
 
 "We can't afford it." We can talk about options in the session.
 "We're too far gone." If you're still reading this, you're not.
-"It's too awkward to talk about sex." Not with me. Nothing you say will shock me, I promise.
+"It's too awkward to talk about intimacy." Not with me. Nothing you say will shock me, I promise.
 
 [Book your free discovery session](https://tidycal.com/tarishatourok/get-the-love-you-desire-discovery-session)
 
@@ -316,7 +316,7 @@ Six months from now. A Tuesday night. Nothing special.
 
 You're in the kitchen. Your partner walks past and puts a hand on your waist. And instead of tensing up, or wondering what it means, you lean in.
 
-You laugh at something stupid. You talk properly after the kids go to bed. Sex isn't a negotiation anymore. It's play. Sometimes it happens, sometimes it's just holding each other, and both feel good.
+You laugh at something stupid. You talk properly after the kids go to bed. Intimacy isn't a negotiation anymore. It's play. Sometimes it happens, sometimes it's just holding each other, and both feel good.
 
 You're not flatmates. You're lovers again.
 

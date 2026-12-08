@@ -8,14 +8,14 @@ One master video (about 4 minutes) for your Psychology Today profile, a 60 secon
 
 **Title options:**
 - The Two Cycles That Pull Couples Apart
-- Why One of You Wants Sex and the Other Pulls Away
+- Why One of You Wants Physical Intimacy and the Other Pulls Away
 - It's Not Your Libido. It's Your Cycle.
 
 **Length:** about 600 words, roughly 4 minutes at a relaxed pace.
 
 **[HOOK, 0:00]**
 
-One of you wants more sex. The other one keeps finding reasons not to.
+One of you wants more physical intimacy. The other one keeps finding reasons not to.
 
 And somehow you've ended up fighting about the dishes, the phone, the in-laws... everything except the thing that hurts.
 
@@ -47,7 +47,7 @@ Now watch the same dance move into the bedroom.
 
 The partner with more desire initiates. The other one feels pressure, and their body puts the brakes on. "I'm tired." "Not tonight."
 
-So they start avoiding anything that might lead to sex. Fewer hugs. Going to bed at different times.
+So they start avoiding anything that might lead to physical intimacy. Fewer hugs. Going to bed at different times.
 
 The partner who initiates feels rejected. So they either push harder, or stop trying altogether.
 
@@ -59,7 +59,7 @@ These two cycles feed each other.
 
 When you feel disconnected during the day, it's hard for your body to open at night. For most people, desire needs safety first.
 
-And when sex keeps going wrong, you feel more distant during the day. More tense. More careful with each other.
+And when physical intimacy keeps going wrong, you feel more distant during the day. More tense. More careful with each other.
 
 That's why date nights and new lingerie don't usually fix it. They don't touch the cycle.
 
@@ -71,7 +71,7 @@ First, name the cycle together. "We're doing the thing again." The cycle becomes
 
 Second, share what's underneath. The fear, not the complaint. "I miss you." "I freeze because I'm scared of letting you down."
 
-Third, take the pressure off sex for a while. Touch that doesn't have to go anywhere. Pleasure over performance. Orgasm isn't the goal. Connection is.
+Third, take the pressure off physical intimacy for a while. Touch that doesn't have to go anywhere. Pleasure over performance. Orgasm isn't the goal. Connection is.
 
 When the pressure comes off and people feel safe, desire often starts to come back.
 

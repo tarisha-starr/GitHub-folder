@@ -4,7 +4,7 @@ Slides: slide-1.png to slide-8.png (1080 x 1350, Instagram portrait). Post them 
 
 ## Instagram caption (under 2,200 characters)
 
-One of you wants sex. The other keeps finding reasons not to.
+One of you wants intimacy. The other keeps finding reasons not to.
 
 You're not broken. Your marriage isn't broken. You're stuck in a cycle, and the cycle is the problem, not either of you.
 
@@ -22,7 +22,7 @@ Love life matters. Let's figure this out together so you don't end up polite fla
 
 ## Facebook caption (your full post)
 
-If one of you wants sex and the other one keeps finding reasons not to...
+If one of you wants intimacy and the other one keeps finding reasons not to...
 
 You're not broken. Your marriage isn't broken.
 
@@ -44,7 +44,7 @@ THE SEXUAL CYCLE
 
 Take that exact same dance into the bedroom.
 
-The partner who wants more sex initiates. A hand on the hip. A look. A "so... tonight?"
+The partner who wants more physical intimacy initiates. A hand on the hip. A look. A "so... tonight?"
 
 The other partner feels it like pressure. Their body tightens. Their brakes slam on. They say "I'm tired", and sometimes they are tired, but mostly they're tired of feeling like they owe something.
 
@@ -54,7 +54,7 @@ And the initiating partner feels rejected. Again. And again. So they either push
 
 Both of them end up lonely. Both of them think the other one doesn't care.
 
-These two cycles feed each other. When you feel disconnected during the day, your body doesn't want to open at night. That's not a libido problem. That's a safety and emotional connection problem. And when sex keeps going wrong at night, you feel more disconnected during the day.
+These two cycles feed each other. When you feel disconnected during the day, your body doesn't want to open at night. That's not a libido problem. That's a safety and emotional connection problem. And when physical intimacy keeps going wrong at night, you feel more disconnected during the day.
 
 That's why "just schedule date night" doesn't work. That's why buying lingerie doesn't work. That's just putting a plaster on it.
 
@@ -64,7 +64,7 @@ That's why "just schedule date night" doesn't work. That's why buying lingerie d
 
 2. Get underneath. The reacher shares the fear, not the complaint. "I miss you. I'm scared we're losing us." The withdrawer shares what's going on inside instead of disappearing. "I freeze because I feel like I'm failing you."
 
-3. Take the pressure off sex. Completely. Touch that doesn't have to go anywhere. Pleasure that doesn't need a finish line. Orgasm is not the goal. Connection is.
+3. Take the pressure off physical intimacy. Completely. Touch that doesn't have to go anywhere. Pleasure that doesn't need a finish line. Orgasm is not the goal. Connection is.
 
 When the avoiding partner feels safe, their desire often comes back, because they feel met.
 

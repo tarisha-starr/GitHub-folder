@@ -11,7 +11,7 @@ Booking link (the one you send everyone who comments COUPLES): https://tidycal.c
 This is a mini launch, not a pile of random posts. Jeff Walker would call it a sequence. Seth Godin would say: pick your smallest viable audience and talk only to them.
 
 **Your smallest viable audience:**
-Couples together 10+ years. Kids, careers, a calendar that runs them. Still love each other. Haven't had good sex in ages. One of them wants more, one of them goes quiet. They're not on the edge of divorce. They're on the edge of becoming flatmates.
+Couples together 10+ years. Kids, careers, a calendar that runs them. Still love each other. Haven't been close in bed in ages. One of them wants more, one of them goes quiet. They're not on the edge of divorce. They're on the edge of becoming flatmates.
 
 **The offer:** 3 couples spots left. EFT couples therapy plus sex therapy. Auckland or online.
 
@@ -39,8 +39,8 @@ Every DM that says COUPLES gets a personal voice note from you within a few hour
 ## 1. Five minute video script
 
 **Title options:**
-- The Cycle That's Killing Your Sex Life
-- Why One of You Wants Sex and the Other One Hides
+- The Cycle That's Killing Your Love Life
+- Why One of You Wants Intimacy and the Other One Hides
 - It's Not Your Libido. It's Your Cycle.
 
 **Length:** about 750 words, roughly 5 minutes at a relaxed pace.
@@ -49,7 +49,7 @@ Every DM that says COUPLES gets a personal voice note from you within a few hour
 
 **[HOOK, straight to camera, 0:00]**
 
-If one of you wants sex and the other one keeps finding reasons not to...
+If one of you wants intimacy and the other one keeps finding reasons not to...
 
 You're not broken. Your marriage isn't broken.
 
@@ -85,7 +85,7 @@ Stay with me, because this is where it gets interesting.
 
 Now. Take that exact same dance and walk it into the bedroom.
 
-The partner who wants more sex initiates. A hand on the hip. A look. A "so... tonight?"
+The partner who wants more physical intimacy initiates. A hand on the hip. A look. A "so... tonight?"
 
 The other partner feels it like pressure. Their body tightens. Their brakes slam on. They say "I'm tired", and sometimes they are tired, but mostly they're tired of feeling like they owe something.
 
@@ -103,7 +103,7 @@ These two cycles are married to each other.
 
 When you feel disconnected during the day, your body doesn't want to open at night. That's not a libido problem. That's a safety problem.
 
-And when sex keeps going wrong at night, you feel more disconnected during the day. More tense. More careful. More snappy over the dishwasher.
+And when physical intimacy keeps going wrong at night, you feel more disconnected during the day. More tense. More careful. More snappy over the dishwasher.
 
 So the emotional cycle fuels the sexual cycle. And the sexual cycle fuels the emotional cycle.
 
@@ -117,7 +117,7 @@ First. Name the cycle together. Out loud. "Oh, we're doing the thing again." The
 
 Second. Get underneath. The reacher shares the fear, not the complaint. "I miss you. I'm scared we're losing us." The withdrawer shares what's going on inside instead of disappearing. "I freeze because I feel like I'm failing you."
 
-Third. Take the pressure off sex. Completely. Touch that doesn't have to go anywhere. Pleasure that doesn't need a finish line. Orgasm is not the goal. Connection is.
+Third. Take the pressure off physical intimacy. Completely. Touch that doesn't have to go anywhere. Pleasure that doesn't need a finish line. Orgasm is not the goal. Connection is.
 
 When the avoiding partner feels safe, their desire often comes back, because they feel met.
 
@@ -190,7 +190,7 @@ They're flooded.
 
 In EFT we slow everything right down so the quiet one can find their words. Watching a "withdrawer" say "I'm scared of losing you" for the first time is the most beautiful thing in my job.
 
-Is there a quiet one in your house? Tag them. Gently.
+Is there a quiet one in your house? Tag them. Kindly.
 
 Comment COUPLES to book a free discovery session.
 
@@ -212,7 +212,7 @@ You catch the cycle before it catches you.
 You fight shorter. You repair faster.
 You start turning toward each other in the kitchen again.
 
-That last one? That's where good sex starts.
+That last one? That's where good intimacy starts.
 
 Comment COUPLES to book a free discovery session.
 
@@ -238,7 +238,7 @@ That's EFT.
 DM me COUPLES to book a free discovery session.
 
 **EFT 10**
-Most couples therapists get awkward when you mention sex.
+Most couples therapists get awkward when you mention intimacy.
 
 I don't.
 
@@ -255,7 +255,7 @@ I've got 3 couples spots left. Comment COUPLES to book a free discovery session.
 ## 3. Ten posts: sex therapy when one partner avoids sex
 
 **AVOID 1**
-You don't hate sex.
+You don't hate intimacy.
 
 You hate pressure.
 
@@ -270,7 +270,7 @@ To the partner who keeps getting turned down:
 
 It's not that they don't find you attractive.
 
-It's that sex has started to feel like a test they keep failing. So they stop sitting the exam.
+It's that intimacy has started to feel like a test they keep failing. So they stop sitting the exam.
 
 We can change the exam.
 
@@ -326,9 +326,9 @@ Nobody wins this game. So let's stop playing it.
 Send this to your partner. Then DM me COUPLES to book a free discovery session.
 
 **AVOID 7**
-My most controversial advice for couples who aren't having sex?
+My most controversial advice for couples who aren't being intimate?
 
-Stop trying to have sex.
+Stop chasing physical intimacy.
 
 Take intercourse off the table for a while.
 
@@ -343,18 +343,18 @@ Comment COUPLES to book a free discovery session.
 **AVOID 8**
 Orgasm isn't the goal.
 
-But when sex has a finish line, someone's always worried about getting there. And worry is the fastest brake there is.
+But when intimacy has a finish line, someone's always worried about getting there. And worry is the fastest brake there is.
 
 When pleasure is the goal, there's no way to fail.
 
 Comment COUPLES to book a free discovery session.
 
 **AVOID 9**
-If sex hurts, of course you're avoiding it.
+If physical intimacy hurts, of course you're avoiding it.
 
 Your body's not being difficult. She's being smart.
 
-Pain during sex, menopause changes, old trauma... these are things we can work with. Gently. At your pace. With your partner beside you, not waiting at the door.
+Pain during intimacy, menopause changes, old trauma... these are things we can work with. Slowly. At your pace. With your partner beside you, not waiting at the door.
 
 You don't have to grit your teeth through it. Comment COUPLES to book a free discovery session.
 
@@ -378,13 +378,13 @@ Each one: hook on screen in the first second, you talking to camera, under 45 se
 **REEL 1: Seed (Pain)**
 On-screen hook: *You're not flatmates. You're stuck in a cycle.*
 Script:
-"Do you two get along fine... until anyone mentions sex? Then the whole house goes cold? That doesn't mean your marriage is dead. It means you're in a cycle. One of you reaches, one of you retreats, and you both end up lonely. Follow along this week. I'm going to show you how to break it."
+"Do you two get along fine... until anyone mentions intimacy? Then the whole house goes cold? That doesn't mean your marriage is dead. It means you're in a cycle. One of you reaches, one of you retreats, and you both end up lonely. Follow along this week. I'm going to show you how to break it."
 Caption: Flatmates with a mortgage? This week I'm breaking down the cycle. Follow so you don't miss this week. Or comment COUPLES to book a free discovery session now.
 
 **REEL 2: Seed (Curiosity)**
 On-screen hook: *The partner who says no isn't the problem.*
 Script:
-"Controversial, I know. But in my office, the one avoiding sex is usually the one feeling the most pressure. And the one initiating is usually the one feeling the most rejected. Same pain. Opposite moves. Tomorrow I'll tell you what I do about it."
+"Controversial, I know. But in my office, the one avoiding physical intimacy is usually the one feeling the most pressure. And the one initiating is usually the one feeling the most rejected. Same pain. Opposite moves. Tomorrow I'll tell you what I do about it."
 Caption: Which one are you? Avoider or initiator? Tell me in the comments. Send it to your partner and see what they say.
 
 **REEL 3: Seed (Reframe)**
@@ -394,7 +394,7 @@ Script:
 Caption: Your desire's not gone, darling. It's buried. Comment COUPLES and I'll send you the link to book a free discovery session.
 
 **REEL 4: Value (point to long video)**
-On-screen hook: *The 2 cycles killing your sex life*
+On-screen hook: *The 2 cycles killing your love life*
 Script:
 "There's an emotional cycle during the day and a sexual cycle at night. And they feed each other. I made a full five minute video breaking it down. Comment VIDEO and I'll send it to you. Watch it with your partner tonight. Then just ask each other: which bit was us?"
 Caption: Watch it together. Then tell me what you noticed. Comment COUPLES to book a free discovery session.
@@ -406,9 +406,9 @@ Script:
 Caption: You don't need a script. You need to feel safe. Comment COUPLES to book a free discovery session.
 
 **REEL 6: Proof (Story)**
-On-screen hook: *Haven't had sex in years? Do this first.*
+On-screen hook: *Haven't been intimate in years? Do this first.*
 Script:
-"Couples who haven't touched each other in years often think the answer is more sex. My first suggestion is usually the opposite. Take sex off the table. When one of you stops feeling like a vending machine and the other stops feeling like a beggar, something shifts. Curiosity comes back. You start wanting each other again."
+"Couples who haven't touched each other in years often think the answer is more physical intimacy. My first suggestion is usually the opposite. Take physical intimacy off the table. When one of you stops feeling like a vending machine and the other stops feeling like a beggar, something shifts. Curiosity comes back. You start wanting each other again."
 Caption: Desire comes back when pressure leaves. Comment COUPLES to book a free discovery session.
 *(A client story you've got written consent to share will beat this version. Change identifying details. Never make one up.)*
 
@@ -506,7 +506,7 @@ Which energy is louder in you? Then ask your partner which one's louder in them.
 Comment COUPLES to book a free discovery session.
 
 **POLARITY 6**
-Fair. Equal. Great team. Not having sex?
+Fair. Equal. Great team. Not being intimate?
 
 You might be stuck in stage two.
 
