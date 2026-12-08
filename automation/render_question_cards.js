@@ -49,11 +49,11 @@ const COUPLES = {
   size: 86,
   footer: "line",
   themes: {
-    connection: { bg: "#1A1B1D", glow: "#2A2B2E", ink: "#F5EFE3", accent: "#B8945A", rule: "#B8945A" },
-    conflict:   { bg: "#FBF7EE", glow: "#FFFFFF", ink: "#1A1B1D", accent: "#8A6A34", rule: "#B8945A" },
-    sex:        { bg: "#141517", glow: "#26231F", ink: "#FBF7EE", accent: "#B8945A", rule: "#B8945A" },
-    life:       { bg: "#F5EFE3", glow: "#FBF7EE", ink: "#1A1B1D", accent: "#8A6A34", rule: "#B8945A" },
-    repair:     { bg: "#F6F4F1", glow: "#FFFFFF", ink: "#1A1B1D", accent: "#8A6A34", rule: "#B8945A" },
+    connection: { bg: "#1A1B1D", glow: "#1A1B1D", ink: "#F5EFE3", accent: "#B8945A", rule: "#B8945A" },
+    conflict:   { bg: "#1A1B1D", glow: "#1A1B1D", ink: "#F5EFE3", accent: "#B8945A", rule: "#B8945A" },
+    sex:        { bg: "#1A1B1D", glow: "#1A1B1D", ink: "#F5EFE3", accent: "#B8945A", rule: "#B8945A" },
+    life:       { bg: "#1A1B1D", glow: "#1A1B1D", ink: "#F5EFE3", accent: "#B8945A", rule: "#B8945A" },
+    repair:     { bg: "#1A1B1D", glow: "#1A1B1D", ink: "#F5EFE3", accent: "#B8945A", rule: "#B8945A" },
   },
 };
 
