@@ -47,13 +47,14 @@ const COUPLES = {
   font: '"Marcellus",Georgia,serif',
   weight: 400,
   size: 86,
-  footer: "line",
+  footer: "plain",
+  // Three website colours, swapped around so the feed has variety. Each card is one solid colour.
   themes: {
-    connection: { bg: "#1A1B1D", glow: "#1A1B1D", ink: "#F5EFE3", accent: "#B8945A", rule: "#B8945A" },
-    conflict:   { bg: "#1A1B1D", glow: "#1A1B1D", ink: "#F5EFE3", accent: "#B8945A", rule: "#B8945A" },
-    sex:        { bg: "#1A1B1D", glow: "#1A1B1D", ink: "#F5EFE3", accent: "#B8945A", rule: "#B8945A" },
-    life:       { bg: "#1A1B1D", glow: "#1A1B1D", ink: "#F5EFE3", accent: "#B8945A", rule: "#B8945A" },
-    repair:     { bg: "#1A1B1D", glow: "#1A1B1D", ink: "#F5EFE3", accent: "#B8945A", rule: "#B8945A" },
+    connection: { bg: "#1A1B1D", glow: "#1A1B1D", ink: "#F5EFE3", accent: "#B8945A" },
+    conflict:   { bg: "#B8945A", glow: "#B8945A", ink: "#1A1B1D", accent: "#F5EFE3" },
+    sex:        { bg: "#F5EFE3", glow: "#F5EFE3", ink: "#1A1B1D", accent: "#B8945A" },
+    life:       { bg: "#1A1B1D", glow: "#1A1B1D", ink: "#B8945A", accent: "#F5EFE3" },
+    repair:     { bg: "#B8945A", glow: "#B8945A", ink: "#F5EFE3", accent: "#1A1B1D" },
   },
 };
 
@@ -66,7 +67,9 @@ function html(brand, card) {
   const t = brand.themes[card.theme];
   const footer = brand.footer === "bar"
     ? `<div class="bar">${esc(brand.site)}</div>`
-    : `<div class="site"><span class="rule"></span>${esc(brand.site)}</div>`;
+    : brand.footer === "plain"
+      ? `<div class="site">${esc(brand.site)}</div>`
+      : `<div class="site"><span class="rule"></span>${esc(brand.site)}</div>`;
   const bottom = brand.footer === "bar" ? 260 : 230;
   return `<!doctype html><html><head><meta charset="utf-8">
 <link href="${FONTS}" rel="stylesheet">
