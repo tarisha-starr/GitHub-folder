@@ -5,13 +5,9 @@
     "question": "When did you last feel like a team, not roommates?",
     "caption_tail": "Roommates share the bills. A team shares the load, the jokes and the hard days. Somewhere along the way it's easy to slip from one into the other without noticing.\n\nTalk about this tonight.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
       "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#relationshipadvice",
+      "#roommatesyndrome"
     ],
     "approved": true
   },
@@ -21,28 +17,20 @@
     "question": "What's the fight you two keep having, and what's it about underneath?",
     "caption_tail": "Most couples aren't fighting about the dishes. Underneath, it's: do I matter to you? Are you there for me?\n\nSend this to your partner and see what comes up.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#couplescommunication",
+      "#relationshipadvice",
+      "#conflictresolution"
     ],
     "approved": true
   },
   {
     "id": 3,
     "theme": "sex",
-    "question": "When did sex start to feel like another job on the list?",
-    "caption_tail": "When intimacy becomes one more thing to tick off, it's usually a sign you're both feeling disconnected.\n\nAre you able to start this difficult conversation? Or do you keep avoiding it?\n\ncouplestherapy.co.nz",
+    "question": "When did intimacy start to feel like another job on the list?",
+    "caption_tail": "When it becomes one more thing to tick off, it's usually a sign you're both feeling disconnected.\n\nAre you able to start this difficult conversation? Or do you keep avoiding it?\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
       "#intimacy",
+      "#marriageadvice",
       "#reconnect"
     ],
     "approved": true
@@ -53,15 +41,11 @@
     "question": "When did your relationship end up last on the list?",
     "caption_tail": "Work, kids, ageing parents, the house. Your relationship gets whatever's left over, and most weeks that's not much.\n\nBe honest. Where does it sit in your week?\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#marriagetips",
+      "#relationshipadvice",
+      "#qualitytime"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 5,
@@ -69,15 +53,11 @@
     "question": "What hurt from years ago are you both still tiptoeing around?",
     "caption_tail": "Not talking about it doesn't make it go away. You both know it's there.\n\nIf it feels too big to talk about on your own, book a free Get the Love You Desire talk with me.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
+      "#forgiveness",
       "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#emotionalhealing"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 6,
@@ -85,15 +65,11 @@
     "question": "What do you miss most about how you two used to be?",
     "caption_tail": "The laughing. The long coffees. Reaching for each other without thinking. If you miss it, that's a good sign. It means you still want it.\n\nTell your partner one thing you miss.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
+      "#reconnect",
       "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#longtermrelationship"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 7,
@@ -101,31 +77,23 @@
     "question": "When you criticise, what are you hoping your partner will finally hear?",
     "caption_tail": "\"You never help\" usually means \"I feel so alone with all of this.\" The second one is a lot easier to hear.\n\nTry saying what's underneath, just once this week.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#couplescommunication",
+      "#marriagetips",
+      "#relationshipadvice"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 8,
     "theme": "sex",
-    "question": "What if one of you wants sex first, and the other wants it once you get going?",
+    "question": "What if one of you wants physical intimacy first, and the other wants it once you get going?",
     "caption_tail": "Some people feel desire out of nowhere. Others only feel it once things get started. Neither is broken. It just helps to know which one you are.\n\nWhich are you? Ask your partner too.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
       "#intimacy",
-      "#reconnect"
+      "#responsivedesire",
+      "#marriageadvice"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 9,
@@ -133,15 +101,11 @@
     "question": "Do your kids see two people who love each other, or two people who run a house?",
     "caption_tail": "Kids learn what love looks like by watching you. Not what you say. How you are with each other in the kitchen at 6pm.\n\nWhat would you like them to see?\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#marriageafterkids",
+      "#marriagetips",
+      "#relationshipgoals"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 10,
@@ -149,15 +113,11 @@
     "question": "What would you need to forgive, to feel close again?",
     "caption_tail": "Forgiving doesn't mean pretending it didn't happen. It means you stop carrying it around, so there's room for each other again.\n\nTake your time with this one.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#forgiveness",
+      "#reconnect",
+      "#couplestherapy"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 11,
@@ -165,15 +125,11 @@
     "question": "When your partner talks, are you listening, or getting ready to defend yourself?",
     "caption_tail": "When we think we're about to be blamed, we stop listening and start building our case. We all do it.\n\nNext time, listen for how they feel, not whether they've got the facts right.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#couplescommunication",
+      "#activelistening",
+      "#relationshipadvice"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 12,
@@ -181,15 +137,11 @@
     "question": "What if your partner shuts down because they're overwhelmed, not because they don't care?",
     "caption_tail": "When someone goes silent it can look like they don't care. A lot of the time they're flooded and can't find the words.\n\nAsk your partner what's going on for them when they shut down.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#stonewalling",
+      "#couplescommunication",
+      "#emotionallyfocusedtherapy"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 13,
@@ -197,15 +149,11 @@
     "question": "What would you love more of in bed, if you could say it without it turning into a fight?",
     "caption_tail": "Lots of couples never say what they'd like, because last time someone tried, somebody got hurt.\n\nStart with something small and kind. Send this to your partner.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
       "#intimacy",
-      "#reconnect"
+      "#couplescommunication",
+      "#marriageadvice"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 14,
@@ -213,15 +161,11 @@
     "question": "What would one evening a week, just for the two of you, change?",
     "caption_tail": "One evening. No phones, no kids' timetables, no talking about the bills. It sounds too simple, and it can change your whole week.\n\nWhich night could be yours?\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#datenight",
+      "#qualitytime",
+      "#marriagetips"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 15,
@@ -229,15 +173,11 @@
     "question": "What if saying sorry first is strength, not losing?",
     "caption_tail": "Going first isn't giving in. It says this relationship matters more to me than being right.\n\nWho usually goes first in your house?\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#relationshipadvice",
+      "#conflictresolution",
+      "#marriagetips"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 16,
@@ -245,15 +185,11 @@
     "question": "What would you say to your partner if you knew they wouldn't get defensive?",
     "caption_tail": "Most of us hold back to avoid a fight. Do that for years and a lot goes unsaid.\n\nWhat would you say? You don't have to say it today. Just notice it.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#couplescommunication",
+      "#relationshipadvice",
+      "#emotionallyfocusedtherapy"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 17,
@@ -261,31 +197,23 @@
     "question": "In your arguments, who usually chases and who usually shuts down?",
     "caption_tail": "One of you pushes to talk, the other pulls away. The more one pushes, the more the other backs off. I see this with so many couples, and it can change.\n\nWhich one are you?\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
+      "#attachmentstyles",
       "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#couplestherapy"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 18,
     "theme": "sex",
-    "question": "Is it that you don't want sex, or that you don't want the sex you're having?",
-    "caption_tail": "Often desire hasn't gone anywhere. It's the sex you're having that isn't doing it for you anymore.\n\nBe honest with yourself first, then talk to your partner.\n\ncouplestherapy.co.nz",
+    "question": "Is it that you don't want intimacy, or that you don't want the kind of intimacy you're having?",
+    "caption_tail": "Often desire hasn't gone anywhere. It's the kind of intimacy you're having that isn't doing it for you anymore.\n\nBe honest with yourself first, then talk to your partner.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
       "#intimacy",
-      "#reconnect"
+      "#desire",
+      "#marriageadvice"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 19,
@@ -293,15 +221,11 @@
     "question": "Who carries the mental load in your house, and have you ever talked about it?",
     "caption_tail": "Birthdays, the dentist, school forms, what's for dinner. One person usually keeps track of all of it, and it's exhausting.\n\nTalk about it tonight, without keeping score.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#mentalload",
+      "#marriagetips",
+      "#relationshipadvice"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 20,
@@ -309,15 +233,11 @@
     "question": "What does your partner do right that you've stopped noticing?",
     "caption_tail": "After years together it's easy to only see what's missing. Your partner probably gets a lot more right than you've told them lately.\n\nTell them one thing today.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
+      "#appreciation",
+      "#marriagetips",
       "#reconnect"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 21,
@@ -325,15 +245,11 @@
     "question": "When did you last turn towards each other instead of towards your phones?",
     "caption_tail": "Phones are easy. They don't need anything from us. Your partner does, and so do you.\n\nTry one evening this week with the phones in another room.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#reconnect",
+      "#qualitytime",
+      "#relationshipadvice"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 22,
@@ -341,31 +257,23 @@
     "question": "What if neither of you is the problem, and the pattern is?",
     "caption_tail": "Once you both see the pattern as the problem, you stop treating each other like the enemy. That's when things start to change.\n\nWhat does your pattern look like?\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
       "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#couplestherapy",
+      "#relationshipadvice"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 23,
     "theme": "sex",
     "question": "What turns your partner off that they've never told you?",
-    "caption_tail": "Some things are hard to say, especially about sex. So we say nothing, and our partner keeps guessing.\n\nMake it safe to ask. Send this to your partner.\n\ncouplestherapy.co.nz",
+    "caption_tail": "Some things are hard to say, especially about physical intimacy. So we say nothing, and our partner keeps guessing.\n\nMake it safe to ask. Send this to your partner.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
       "#intimacy",
-      "#reconnect"
+      "#couplescommunication",
+      "#marriageadvice"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 24,
@@ -373,15 +281,11 @@
     "question": "What if your partner's grumpiness is exhaustion, not rejection?",
     "caption_tail": "Tired people snap. Stressed people pull away. It feels personal, but often it isn't about you at all.\n\nWhat might your partner be carrying right now?\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#marriagetips",
+      "#relationshipadvice",
+      "#burnout"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 25,
@@ -389,15 +293,11 @@
     "question": "What do you each want the next ten years to feel like?",
     "caption_tail": "You've built a life together. Now you get to decide what the next bit feels like, not just what it looks like.\n\nAsk each other over dinner this week.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#longtermrelationship",
+      "#marriagegoals",
+      "#couplestherapy"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 26,
@@ -405,15 +305,11 @@
     "question": "Do you know what your partner is most worried about right now?",
     "caption_tail": "You can share a bed and still not know what keeps the other one up at night.\n\nAsk tonight. Then just listen.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#emotionalconnection",
+      "#relationshipadvice",
+      "#marriagetips"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 27,
@@ -421,31 +317,23 @@
     "question": "What would change if you said \"I'm hurt\" instead of \"You always\"?",
     "caption_tail": "\"You always\" starts a fight. \"I'm hurt\" starts a conversation.\n\nTry it next time things heat up.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#couplescommunication",
+      "#conflictresolution",
+      "#marriageadvice"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 28,
     "theme": "sex",
-    "question": "When did you last touch each other with no expectation of sex?",
-    "caption_tail": "When every touch feels like it might lead to sex, a lot of people stop touching altogether. A hug that doesn't want anything can bring you back to each other.\n\nHold hands tonight. That's it.\n\ncouplestherapy.co.nz",
+    "question": "When did you last touch each other with no expectation of physical intimacy?",
+    "caption_tail": "When every touch feels like it might lead to physical intimacy, a lot of people stop touching altogether. A hug that doesn't want anything can bring you back to each other.\n\nHold hands tonight. That's it.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
+      "#physicaltouch",
       "#intimacy",
       "#reconnect"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 29,
@@ -453,15 +341,11 @@
     "question": "When the kids leave home, what will you two talk about?",
     "caption_tail": "The kids will be gone sooner than you think. Couples who keep talking now find it much easier once it's just the two of them.\n\nWhat would you love to talk about?\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
+      "#emptynest",
       "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#longtermrelationship"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 30,
@@ -469,15 +353,11 @@
     "question": "If you started dating each other again, where would you begin?",
     "caption_tail": "On your first dates you were curious about everything. You can get that back, but you have to do it on purpose.\n\nPlan the first one together.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#datenight",
+      "#reconnect",
+      "#marriagetips"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 31,
@@ -485,15 +365,11 @@
     "question": "What if the distance between you isn't a lack of love, just a lack of time together?",
     "caption_tail": "Feeling far apart doesn't always mean the love has gone. Often you've both just been too busy to reach for each other.\n\nFind twenty minutes this week, just the two of you.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#reconnect",
+      "#qualitytime",
+      "#relationshipadvice"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 32,
@@ -501,31 +377,23 @@
     "question": "Are you trying to win the argument, or trying to feel close again?",
     "caption_tail": "You can win the argument and still lose each other a bit more. Feeling close again is the win that lasts.\n\nWhat are you each fighting for?\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#conflictresolution",
+      "#couplescommunication",
+      "#relationshipadvice"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 33,
     "theme": "sex",
-    "question": "What if a \"no\" to sex isn't a \"no\" to you?",
+    "question": "What if a \"no\" to intimacy isn't a \"no\" to you?",
     "caption_tail": "A no can mean I'm tired, I'm stressed, or I need to feel close first. It hardly ever means I don't want you.\n\nTalk about what a no and a yes mean for each of you.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
       "#intimacy",
-      "#reconnect"
+      "#desire",
+      "#couplescommunication"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 34,
@@ -533,15 +401,11 @@
     "question": "What do you need from your partner that you're too tired to ask for?",
     "caption_tail": "Sometimes we're so tired we stop asking for anything, and then feel let down when nobody offers.\n\nName one thing. Say it out loud this week.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#mentalload",
+      "#marriagetips",
+      "#relationshipadvice"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 35,
@@ -549,15 +413,11 @@
     "question": "What do you still love about your partner that you haven't said out loud in a while?",
     "caption_tail": "If you never say it, it starts to feel like it isn't there. Your partner can't hear what you only think.\n\nSay it today. Out loud.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#appreciation",
+      "#reconnect",
+      "#marriagetips"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 36,
@@ -565,15 +425,11 @@
     "question": "When did you stop asking each other how you're doing, and meaning it?",
     "caption_tail": "\"How are you?\" ends up being something we say on the way past. Asking properly, and waiting for the answer, goes a long way.\n\nAsk tonight, and let them finish.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#emotionalconnection",
+      "#reconnect",
+      "#marriageadvice"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 37,
@@ -581,15 +437,11 @@
     "question": "What do you need to hear after a fight that you never ask for?",
     "caption_tail": "After a fight most of us need something simple. I'm sorry. I'm still here. We're okay. We just don't ask for it.\n\nTell your partner what helps you.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
+      "#conflictresolution",
       "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#couplestherapy"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 38,
@@ -597,15 +449,11 @@
     "question": "What's one thing you've been too embarrassed to ask your partner for?",
     "caption_tail": "The things we're most shy to ask for are often the things we want most. Your partner might be wondering the same.\n\nStart small. Send this to them.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
       "#intimacy",
-      "#reconnect"
+      "#couplescommunication",
+      "#relationshipadvice"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 39,
@@ -613,15 +461,11 @@
     "question": "When did you last laugh together, properly?",
     "caption_tail": "Laughing together is one of the quickest ways back to each other. It takes the edge off everything.\n\nDo something a bit silly together this weekend.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#reconnect",
+      "#marriagetips",
+      "#relationshipgoals"
     ],
-    "approved": false
+    "approved": true
   },
   {
     "id": 40,
@@ -629,14 +473,10 @@
     "question": "What's one small thing you could do this week to turn towards each other?",
     "caption_tail": "It doesn't have to be big. A hand on the back, a cup of tea, putting your phone down when they talk.\n\nPick one and do it this week.\n\ncouplestherapy.co.nz",
     "hashtags": [
-      "#couplestherapy",
-      "#marriageadvice",
-      "#relationshiptips",
-      "#emotionallyfocusedtherapy",
-      "#loveafter40",
-      "#intimacy",
-      "#reconnect"
+      "#reconnect",
+      "#marriagetips",
+      "#couplestherapy"
     ],
-    "approved": false
+    "approved": true
   }
 ]
