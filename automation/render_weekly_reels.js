@@ -51,8 +51,11 @@ const SERW = {
     <div class="small">${n > 1 ? `Which one got you?<br>Comment ${comment(n)}.` : "Tell me in the comments."}</div>`,
 };
 
-// The Love Adventure (couples therapy): Soft Autumn, Marcellus 400, Lora.
-// Pine Deep frames the reel; the questions move through Cream, Moss and Camel.
+// Couples Therapy & Retreats palette, as on couplestherapy.co.nz (Dec 2026):
+// charcoal #1A1B1D, gold #B8945A, dark gold #8A6A34, cream #F5EFE3, ivory #FBF7EE,
+// soft panel #F6F4F1. Marcellus 400, Lora. Never the old Love Adventure pine and terracotta.
+// Charcoal frames the reel; the questions move through cream, gold and dark gold.
+// Each scene is one solid colour, like the couples question cards.
 const COUPLES = {
   questions: "couples_questions.json",
   reels: "couples_reels.json",
@@ -60,13 +63,13 @@ const COUPLES = {
   display: '"Marcellus",Georgia,serif',
   body: '"Lora",Georgia,serif',
   qWeight: 400, qSize: 94, titleSize: 120, subSize: 50, smallSize: 50,
-  footer: "line",
-  site: "theloveadventure.com",
-  frame: { bg: "#1F2C1F", glow: "#2D3E2C", ink: "#F5EFE3", accent: "#C9A579", rule: "#C75D3D" },
+  footer: "plain",
+  site: "couplestherapy.co.nz",
+  frame: { bg: "#1A1B1D", glow: "#1A1B1D", ink: "#F5EFE3", accent: "#B8945A" },
   colours: [
-    { bg: "#F5EFE3", glow: "#FDFBF5", ink: "#1F2C1F", accent: "#9E4A2A", rule: "#C75D3D" },
-    { bg: "#5D6B3F", glow: "#6E7C4E", ink: "#FBF7EE", accent: "#F5EFE3", rule: "#B8945A" },
-    { bg: "#C9A579", glow: "#D6B88F", ink: "#1F2C1F", accent: "#1F2C1F", rule: "#9E4A2A" },
+    { bg: "#F5EFE3", glow: "#F5EFE3", ink: "#1A1B1D", accent: "#8A6A34" },
+    { bg: "#B8945A", glow: "#B8945A", ink: "#1A1B1D", accent: "#1A1B1D" },
+    { bg: "#8A6A34", glow: "#8A6A34", ink: "#FBF7EE", accent: "#F5EFE3" },
   ],
   intro: (n) => `<div class="title">${n > 1 ? "Three questions to ask each other" : "One last question to ask each other"}</div>`,
   end: (n) => `<div class="title">${n > 1 ? `Which one hit home?` : "Ask each other tonight"}</div>
@@ -81,7 +84,9 @@ const typeset = (s) => s.replace(/(^|[\s(])"/g, "$1“").replace(/"/g, "”").re
 function page(s, t, inner) {
   const footer = s.footer === "bar"
     ? `<div class="bar">${esc(s.site)}</div>`
-    : `<div class="site"><span class="rule"></span>${esc(s.site)}</div>`;
+    : s.footer === "plain"
+      ? `<div class="site">${esc(s.site)}</div>`
+      : `<div class="site"><span class="rule"></span>${esc(s.site)}</div>`;
   return `<!doctype html><html><head><meta charset="utf-8">
 <link href="${FONTS}" rel="stylesheet">
 <style>

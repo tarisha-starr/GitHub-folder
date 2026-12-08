@@ -114,7 +114,7 @@ finale), posting from the Sunday after `QUESTIONS_LAUNCH_DATE`.
 | brand | series | reels | colours |
 |---|---|---|---|
 | `serw` | The Second Awakening: rewild your sexuality after 40 | `videos/awakening/` | navy, burgundy, cream, deep wine |
-| `couples` | Three questions to ask each other | `videos/couples/` | Pine Deep, Cream, Moss, Camel |
+| `couples` | Three questions to ask each other | `videos/couples/` | Couples Therapy palette: charcoal frame, cream, gold, dark gold; couplestherapy.co.nz |
 
 - `content/second_awakening_reels.json` and `content/couples_reels.json`:
   which questions each reel uses, plus its caption
@@ -128,3 +128,5 @@ finale), posting from the Sunday after `QUESTIONS_LAUNCH_DATE`.
 
 They use the same `QUESTIONS_ENABLED` switch and `QUESTION_BRANDS` setting
 as the cards.
+Every reel carries `"approved": false` until Tarisha approves it; the push
+script skips any reel that is not approved.
