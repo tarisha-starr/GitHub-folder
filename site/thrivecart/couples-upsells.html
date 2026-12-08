@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Couples Upsell Pages</title>
+<meta name="claude:search" content="Previews of two one-click upsell pages shown after checkout: private sessions around a couples weekend workshop, and follow-up sessions after a private couples intensive. Dark charcoal header, gold accents, a journey line of sessions, price box, accept button and decline link, with copyable text and code for the checkout builder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plain and warm, the voice of the Couples Therapy pages.
+   IDEA: the page a couple sees right after paying, a quiet "one more thing".
+   PICTURE: charcoal header, then a journey line showing where the extra sessions sit.
+   COLOUR and TYPE: Couples Therapy & Retreats palette: charcoal #1A1B1D, gold #B8945A, cream #F5EFE3, ivory #FBF7EE. Marcellus + Lora.
+   LAYOUT: tabs for the two offers, the upsell page mock, then each thing to paste with Copy. */
+:root{color-scheme:light dark;--bg:light-dark(#EEEBE6,#121315);--ink:light-dark(#1A1B1D,#F0E7D7);--soft:light-dark(#5A564F,#C3B7A3);--box:light-dark(#FBF7EE,#1C1D20);--line:light-dark(#DDD5C7,#34363A)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Lora,Georgia,serif;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding:clamp(20px,4vw,44px) max(4vw,14px)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{font:400 17px Marcellus,Georgia,serif;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid #B8945A;background:transparent;color:inherit;cursor:pointer}
+.tab[aria-selected=true]{background:#B8945A;color:#1A1B1D}
+.tab:focus-visible,.copy:focus-visible{outline:2px solid #B8945A;outline-offset:3px}
+.page{background:#FBF7EE;border-radius:10px;overflow:hidden;box-shadow:0 24px 60px -30px rgba(26,27,29,.5)}
+.native{padding:0 clamp(20px,5vw,48px) 40px;text-align:center;background:#FBF7EE}
+.nbtn{display:block;width:100%;max-width:420px;margin:0 auto;min-height:56px;border:0;border-radius:40px;background:#B8945A;color:#1A1B1D;font:600 17px Lora,serif;letter-spacing:.04em;cursor:default}
+.nnote{font-size:14px;color:#6B655C;margin:12px 0 4px}
+.ndec{display:inline-block;font-size:15px;color:#8A6A34;text-decoration:underline;text-underline-offset:3px;padding:8px}
+.tag{display:block;font-size:13px;color:var(--soft);text-align:center;margin:10px 0 0}
+h2{font:400 28px/1.2 Marcellus,Georgia,serif;margin:44px 0 6px}
+.lede{color:var(--soft);margin:0 0 18px;max-width:65ch}
+.field{background:var(--box);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin-bottom:12px}
+.fh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:4px}
+.fh b{font:400 18px Marcellus,Georgia,serif}
+.where{font-size:14px;color:var(--soft);margin:0 0 8px}
+.val{margin:0;white-space:pre-wrap}
+pre.val{font:13px/1.5 ui-monospace,Menlo,monospace;max-height:190px;overflow:auto;word-break:break-all}
+.copy{flex:none;font:600 14px Lora,serif;min-height:40px;padding:0 16px;border-radius:999px;border:1px solid #B8945A;background:transparent;color:inherit;cursor:pointer}
+ol.how{padding-left:22px;margin:0}ol.how li{margin-bottom:9px}
+.flag{border-left:3px solid #B8945A}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="tabs" role="tablist">
+  <button class="tab" role="tab" id="t-hmt" aria-selected="true" type="button">Hold Me Tight® weekend</button>
+  <button class="tab" role="tab" id="t-int" aria-selected="false" type="button">Private Retreat for Two</button>
+</div>
+
+<div class="page" aria-label="Upsell page preview">
+  <div id="block"></div>
+  <div class="native">
+    <button class="nbtn" type="button" tabindex="-1" id="n-yes"></button>
+    <p class="nnote" id="n-note"></p>
+    <span class="ndec" id="n-no"></span>
+  </div>
+</div>
+<span class="tag">The button and the No thanks link are ThriveCart's own. They're what charge the card in one click.</span>
+
+<h2 id="h-paste"></h2>
+<p class="lede">Each box has its own Copy button. The steps are at the bottom.</p>
+<div id="fields"></div>
+
+<div class="field">
+  <div class="fh"><b>Steps in ThriveCart</b></div>
+  <ol class="how" id="steps"></ol>
+</div>
+<div class="field flag" id="check"></div>
+
+</div>
+
+<script>
+{
+  const STYLE = "<link href=\"https://fonts.googleapis.com/css2?family=Marcellus&family=Lora:ital,wght@0,400;0,600;1,400&display=swap\" rel=\"stylesheet\"><style>"
+  + ".thrivecart-body{background:#FBF7EE!important}"
+  + ".thrivecart-body h1,.thrivecart-body h2,.thrivecart-body h3{font-family:'Marcellus',Georgia,serif!important;font-weight:400!important}"
+  + ".thrivecart-body .pure-button,.thrivecart-body button[type=submit],.thrivecart-body .button{background:#B8945A!important;border-color:#B8945A!important;color:#1A1B1D!important;border-radius:40px!important;font-family:Lora,Georgia,serif!important;font-weight:600!important;letter-spacing:.04em;transition:background .2s,transform .2s}"
+  + ".thrivecart-body .pure-button:hover,.thrivecart-body button[type=submit]:hover,.thrivecart-body .button:hover{background:#A6824A!important;transform:translateY(-1px)}"
+  + ".thrivecart-body a{color:#8A6A34}"
+  + ".ctu{max-width:760px;margin:0 auto;background:#FBF7EE;color:#1A1B1D;font:17px/1.65 Lora,Georgia,serif;text-align:left}"
+  + ".ctu *{box-sizing:border-box}"
+  + ".ctu-ok{background:#F5EFE3;color:#5A4A2C;font:600 15px/1.5 Lora,Georgia,serif;text-align:center;padding:12px 20px}"
+  + ".ctu-head{background:#1A1B1D;color:#F5EFE3;padding:44px 48px 38px;border-bottom:3px solid #B8945A}"
+  + ".ctu-k{display:block;font:600 13px Lora,serif;letter-spacing:.24em;text-transform:uppercase;color:#B8945A;margin-bottom:14px}"
+  + ".ctu h1{font-family:'Marcellus',Georgia,serif!important;font-weight:400;font-size:40px;line-height:1.12;color:#F5EFE3;margin:0 0 12px;text-align:left!important}"
+  + ".ctu-s{font:italic 20px/1.45 Lora,serif;color:#E0C9A0}"
+  + ".ctu-body{padding:36px 48px 8px}"
+  + ".ctu-body p{margin:0 0 14px}"
+  + ".ctu-path{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;margin:30px 0;padding:0;list-style:none}"
+  + ".ctu-path:before{content:'';position:absolute;left:12%;right:12%;top:12px;height:1px;background:#B8945A}"
+  + ".ctu-path li{position:relative;text-align:center;font-size:14px;line-height:1.35;color:#6B655C;padding:0 4px}"
+  + ".ctu-dot{display:block;width:25px;height:25px;margin:0 auto 10px;border-radius:50%;background:#FBF7EE;border:1.5px solid #B8945A;position:relative}"
+  + ".ctu-path .on .ctu-dot{background:#B8945A}"
+  + ".ctu-path .big .ctu-dot{background:#1A1B1D;border-color:#1A1B1D;box-shadow:0 0 0 4px #FBF7EE,0 0 0 5px #B8945A}"
+  + ".ctu-path .on,.ctu-path .big{color:#1A1B1D}"
+  + ".ctu-path .on{font-weight:600}"
+  + ".ctu-offer{background:#F6F4F1;border:2px dashed #B8945A;border-radius:10px;padding:24px 24px 22px;text-align:center;margin:26px 0 30px}"
+  + ".ctu-what{font-family:'Marcellus',Georgia,serif;font-size:21px;line-height:1.3;margin:0 0 6px}"
+  + ".ctu-price{font-family:'Marcellus',Georgia,serif;font-size:46px;line-height:1.05;margin:4px 0;white-space:nowrap}"
+  + ".ctu-price small{display:block;font:italic 16px Lora,serif;color:#8A6A34;margin-top:6px}"
+  + ".ctu-was{font-size:15px;color:#8A6A34;margin:0}"
+  + ".ctu-where{font-size:15px;color:#6B655C;margin:8px 0 0}"
+  + "@media(max-width:640px){.ctu-head{padding:32px 22px 28px}.ctu h1{font-size:31px}.ctu-body{padding:28px 22px 4px}"
+  + ".ctu-path{grid-auto-flow:row;gap:12px}.ctu-path:before{left:12px;right:auto;top:12px;bottom:12px;width:1px;height:auto}"
+  + ".ctu-path li{display:flex;gap:14px;align-items:center;text-align:left}.ctu-dot{margin:0;flex:none}}"
+  + "</style>";
+
+  const O = {
+    hmt: {
+      title: "Hold Me Tight® weekend",
+      ok: "✓ Your place on the Hold Me Tight® weekend is booked. One more thing before you go.",
+      kicker: "Private sessions with Tarisha",
+      h1: "Would you like private sessions around your weekend?",
+      sub: "One session before Hold Me Tight® and three after",
+      body: [
+        "You'll get so much more from the weekend with private sessions around it.",
+        "In the session before, we look at your cycle together, so you arrive knowing what you want to work on.",
+        "In the three sessions after, you take what you learned and use it at home, in the moments when the old cycle starts. That's where the change stays.",
+        "These are on top of the online follow-up session that comes with the weekend."
+      ],
+      path: [["Session 1","on"],["Hold Me Tight® weekend","big"],["Session 2","on"],["Session 3","on"],["Session 4","on"]],
+      what: "4 private couples sessions",
+      price: "NZ$1,000", was: "", where: "In person in Ponsonby or on Zoom",
+      yes: "Yes, add my 4 sessions",
+      note: "One click. NZ$1,000 goes on the card you just used.",
+      no: "No thanks, just the weekend",
+      product: "4 private couples sessions with Tarisha",
+      checkout: "Hold Me Tight® Weekend for Couples",
+      check: "<b>Check one line:</b> \"In person in Ponsonby or on Zoom\" came from your webinar notes. Change it if these sessions work differently."
+    },
+    int: {
+      title: "Private Retreat for Two",
+      ok: "✓ Your Private Retreat for Two is booked. One more thing before you go.",
+      kicker: "After your intensive",
+      h1: "Keep going after your intensive",
+      sub: "5 follow-up sessions with Tarisha, for the price of 4",
+      body: [
+        "Your intensive gives you months of work in a few days. The weeks after are when you put it into practice.",
+        "Once you're home, with work, family and everyday stress, the old cycle can creep back. Regular sessions help you catch it early and keep the closeness you found.",
+        "Your intensive already includes one follow-up session on Zoom. These five come after it, so we keep working together on your repair script and the plan you take home."
+      ],
+      path: [["Intake sessions",""],["Your intensive","big"],["Follow-up, included",""],["5 more sessions","on"]],
+      what: "5 follow-up sessions",
+      price: "NZ$1,000", was: "The price of 4 sessions. The fifth is on me.", where: "On Zoom",
+      yes: "Yes, add my 5 sessions",
+      note: "One click. NZ$1,000 goes on the card you just used.",
+      no: "No thanks, just the intensive",
+      product: "5 follow-up sessions for the price of 4",
+      checkout: "Private Retreat for Two",
+      check: "<b>Check two things:</b> I've said the sessions are on Zoom, like the follow-up that's included. Change it if they can be in person. And \"The fifth is on me\" assumes a session is normally NZ$250, the same as an intake session."
+    }
+  };
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const block = o => STYLE
+    + '<div class="ctu">'
+    + '<div class="ctu-ok">' + esc(o.ok) + '</div>'
+    + '<div class="ctu-head"><span class="ctu-k">' + esc(o.kicker) + '</span><h1>' + esc(o.h1) + '</h1><div class="ctu-s">' + esc(o.sub) + '</div></div>'
+    + '<div class="ctu-body">' + o.body.map(p => '<p>' + esc(p) + '</p>').join('')
+    + '<ol class="ctu-path">' + o.path.map(([t, c]) => '<li' + (c ? ' class="' + c + '"' : '') + '><span class="ctu-dot"></span>' + esc(t) + '</li>').join('') + '</ol>'
+    + '<div class="ctu-offer"><p class="ctu-what">' + esc(o.what) + '</p><p class="ctu-price">' + esc(o.price) + '<small>one payment</small></p>'
+    + (o.was ? '<p class="ctu-was">' + esc(o.was) + '</p>' : '') + '<p class="ctu-where">' + esc(o.where) + '</p></div>'
+    + '</div></div>';
+
+  let F = [];
+  const show = k => {
+    const o = O[k];
+    document.getElementById('t-hmt').setAttribute('aria-selected', k === 'hmt');
+    document.getElementById('t-int').setAttribute('aria-selected', k === 'int');
+    const code = block(o);
+    document.getElementById('block').innerHTML = code;
+    document.getElementById('n-yes').textContent = o.yes;
+    document.getElementById('n-note').textContent = o.note;
+    document.getElementById('n-no').textContent = o.no;
+    document.getElementById('h-paste').textContent = 'What to put in ThriveCart: ' + o.title;
+    F = [
+      ["Upsell product name", "Products, Create product, choose Upsell. Shows on the receipt.", o.product],
+      ["Price", "One-time payment, in NZD.", "1000"],
+      ["Page design", "The upsell page editor: add an HTML element at the top and paste this in. It has everything above the button.", code, true],
+      ["Accept button text", "ThriveCart's own Accept button, under the HTML element.", o.yes],
+      ["Line under the button", "A small text element under the button.", o.note],
+      ["Decline link text", "ThriveCart's own Decline link, at the bottom.", o.no]
+    ];
+    document.getElementById('fields').innerHTML = F.map((f, i) =>
+      '<div class="field"><div class="fh"><b>' + esc(f[0]) + '</b><button class="copy" type="button" data-i="' + i + '">Copy</button></div>'
+      + '<p class="where">' + esc(f[1]) + '</p>'
+      + (f[3] ? '<pre class="val">' + esc(f[2]) + '</pre>' : '<p class="val">' + esc(f[2]) + '</p>') + '</div>').join('');
+    document.getElementById('steps').innerHTML = [
+      'Open the <i>' + esc(o.checkout) + '</i> product, go to <i>Checkout</i>, and switch the bump offer off, so it no longer shows on the checkout.',
+      'Go to <i>Products</i>, <i>Create product</i>, and choose <i>Upsell</i>. Give it the name and price above, as a one-time payment.',
+      'Open the upsell\'s page editor. Add an <i>HTML</i> element at the top and paste in the page design.',
+      'Under it, keep ThriveCart\'s own Accept button and Decline link, and type in their text from above. Add the small line under the button.',
+      'Back on <i>' + esc(o.checkout) + '</i>, open the <i>Funnel</i> tab, add this upsell, and send both Yes and No to your thank you page.',
+      'Turn on test mode and buy it once with a test card. Click Yes and check the second charge goes through without asking for the card again. Then turn test mode off.'
+    ].map(s => '<li>' + s + '</li>').join('');
+    document.getElementById('check').innerHTML = '<p class="val">' + o.check + '</p>';
+  };
+
+  document.getElementById('fields').addEventListener('click', async e => {
+    const b = e.target.closest('.copy'); if (!b) return;
+    try { await navigator.clipboard.writeText(F[+b.dataset.i][2]); b.textContent = 'Copied'; }
+    catch (err) {
+      const r = document.createRange(); r.selectNodeContents(b.closest('.field').querySelector('.val'));
+      const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected';
+    }
+    setTimeout(() => { b.textContent = 'Copy'; }, 2000);
+  });
+  document.getElementById('t-hmt').addEventListener('click', () => show('hmt'));
+  document.getElementById('t-int').addEventListener('click', () => show('int'));
+  show('hmt');
+}
+</script>
+</body>
+</html>
