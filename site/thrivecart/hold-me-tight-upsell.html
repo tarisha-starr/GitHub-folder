@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hold Me Tight Upsell</title>
+<meta name="claude:search" content="A checkout upsell card for a couples workshop, offering four private sessions: one before the weekend and three after. Deep pine green header, cream body, a simple journey line of session dots around the workshop, a price and a terracotta button. Includes copyable HTML for pasting into a checkout page builder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: tender, warm, unhurried; an invitation, not a hard sell.
+   IDEA: the card behaves like a handwritten itinerary for a couple's journey.
+   PICTURE: a journey line, one session before, the workshop, three after.
+   COLOUR and TYPE: Pine Deep anchor, cream relief, gold hairlines, terracotta only on the button. Marcellus 400 + Lora.
+   LAYOUT: one centred card on a soft ground, then the paste-ready code below. */
+:root{color-scheme:light dark;--bg:light-dark(#EDE5D4,#141C14);--ink:light-dark(#2A2520,#F0E7D7);--soft:light-dark(#5C5347,#C3B7A3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Lora",Georgia,serif;overflow-x:clip}
+.band{padding:clamp(28px,5vw,72px) max(5vw,16px)}
+.paste{max-width:760px;margin:0 auto}
+.paste h2{font:400 26px/1.2 "Marcellus",Georgia,serif;margin:0 0 6px}
+.paste p{color:var(--soft);margin:0 0 16px}
+.paste .bar{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:10px}
+.copy{font:500 15px "Lora",Georgia,serif;min-height:44px;padding:0 20px;border-radius:999px;border:1px solid #B8945A;background:transparent;color:var(--ink);cursor:pointer}
+.copy:focus-visible{outline:2px solid #B8945A;outline-offset:3px}
+pre{overflow-x:auto;max-height:340px;background:light-dark(#FBF7EE,#1F2C1F);border:1px solid light-dark(#D9CBB0,#34452F);border-radius:10px;padding:16px;font-size:13px;line-height:1.5}
+.note{font-size:14px;color:var(--soft);margin-top:12px}
+</style>
+</head>
+<body>
+
+<section class="band">
+<style id="hmt-css">
+.hmt{--pine:#1F2C1F;--pine2:#2D3E2C;--terra:#C75D3D;--rust:#9E4A2A;--gold:#B8945A;--cream:#F5EFE3;--ivory:#FBF7EE;--char:#2A2520;--taupe:#7A6B58;
+  max-width:640px;margin:0 auto;border-radius:18px;overflow:hidden;background:var(--ivory);color:var(--char);
+  box-shadow:0 1px 0 rgba(42,37,32,.06),0 24px 60px -24px rgba(31,44,31,.45);font:17px/1.65 "Lora",Georgia,serif;text-align:left}
+.hmt *{box-sizing:border-box}
+.hmt-head{background:radial-gradient(120% 140% at 85% -20%,#3A4F37 0%,var(--pine2) 40%,var(--pine) 100%);color:var(--cream);padding:clamp(28px,6vw,44px) clamp(22px,6vw,48px) clamp(26px,5vw,38px);position:relative}
+.hmt-head::after{content:"";position:absolute;left:clamp(22px,6vw,48px);right:clamp(22px,6vw,48px);bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.hmt-kicker{font-style:italic;color:#D8C29A;margin:0 0 10px;font-size:16px}
+.hmt h2{font:400 clamp(30px,6vw,42px)/1.08 "Marcellus",Georgia,serif;letter-spacing:-.01em;margin:0;text-wrap:balance;color:var(--cream)}
+.hmt-body{padding:clamp(24px,6vw,44px) clamp(22px,6vw,48px) clamp(28px,6vw,44px)}
+.hmt-body p{margin:0 0 14px}
+.hmt-lead{font-size:18px}
+.hmt em{color:var(--rust)}
+.hmt-path{position:relative;display:grid;grid-template-columns:1fr 1.4fr 1fr 1fr 1fr;align-items:start;margin:30px 0 30px;padding:0;list-style:none}
+.hmt-path::before{content:"";position:absolute;left:10%;right:10%;top:13px;height:1px;background:var(--gold)}
+.hmt-path li{position:relative;text-align:center;font-size:14px;line-height:1.35;color:var(--taupe)}
+.hmt-dot{display:block;width:27px;height:27px;margin:0 auto 10px;border-radius:50%;background:var(--ivory);border:1.5px solid var(--pine2);position:relative}
+.hmt-dot::after{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--pine2)}
+.hmt-path .hmt-w .hmt-dot{width:27px;height:27px;border-color:var(--gold);background:var(--gold);box-shadow:0 0 0 5px var(--ivory),0 0 0 6px var(--gold)}
+.hmt-path .hmt-w .hmt-dot::after{inset:8px;background:var(--ivory)}
+.hmt-path .hmt-w{color:var(--char);font-style:italic}
+.hmt-steps{margin:0 0 18px;padding:0;list-style:none}
+.hmt-steps li{padding:14px 0 14px 0;border-top:1px solid #E4D8C2}
+.hmt-steps li:last-child{border-bottom:1px solid #E4D8C2}
+.hmt-steps b{font:400 19px/1.3 "Marcellus",Georgia,serif;display:block;color:var(--pine2);margin-bottom:2px}
+.hmt-close{font-style:italic}
+.hmt-offer{margin-top:26px;background:var(--cream);border-radius:14px;padding:24px clamp(18px,5vw,30px);text-align:center}
+.hmt-what{font:400 20px/1.3 "Marcellus",Georgia,serif;color:var(--pine2);margin:0 0 4px}
+.hmt-price{font:400 clamp(40px,9vw,52px)/1 "Marcellus",Georgia,serif;color:var(--pine);margin:6px 0 2px;white-space:nowrap}
+.hmt-price small{font:italic 15px "Lora",Georgia,serif;color:var(--taupe);margin-left:6px}
+.hmt-sub{font-size:14px;color:var(--taupe);margin:0 0 18px}
+.hmt-yes{display:block;width:100%;max-width:380px;margin:0 auto;min-height:56px;padding:15px 24px;border-radius:999px;background:var(--terra);color:var(--ivory);font:500 18px/1.3 "Lora",Georgia,serif;text-decoration:none;border:0;cursor:pointer;box-shadow:0 10px 24px -12px rgba(158,74,42,.8);transition:background .2s,transform .2s}
+.hmt-yes:hover{background:var(--rust);transform:translateY(-1px)}
+.hmt-yes:focus-visible{outline:2px solid var(--pine2);outline-offset:3px}
+.hmt-no{display:inline-block;margin-top:14px;font-size:15px;color:var(--taupe);text-decoration:underline;text-underline-offset:3px;padding:8px}
+.hmt-sign{margin:24px 0 0;text-align:center;font-style:italic;color:var(--taupe);font-size:15px}
+@media(max-width:520px){
+  .hmt-path{grid-template-columns:1fr;gap:14px;margin:24px 0}
+  .hmt-path::before{left:13px;right:auto;top:13px;bottom:13px;width:1px;height:auto}
+  .hmt-path li{display:flex;align-items:center;gap:14px;text-align:left}
+  .hmt-dot{margin:0;flex:none}
+}
+@media(prefers-reduced-motion:reduce){.hmt-yes{transition:none}.hmt-yes:hover{transform:none}}
+</style>
+<div class="hmt" id="hmt-card">
+  <div class="hmt-head">
+    <p class="hmt-kicker">Before you go, one gentle invitation</p>
+    <h2>Want this to stick? Add four private sessions with me</h2>
+  </div>
+  <div class="hmt-body">
+    <p class="hmt-lead">Here's the thing about a weekend like Hold Me Tight.</p>
+    <p>You'll leave full. Softer with each other. Hopeful.</p>
+    <p>And then Monday arrives. The school run, the inbox, the tired <em>"what's for dinner?"</em> And before you notice, the old dance creeps back in.</p>
+    <p>That's why I want to walk beside you, before and after.</p>
+
+    <ol class="hmt-path" aria-label="Your journey">
+      <li><span class="hmt-dot"></span>Session 1<br>before</li>
+      <li class="hmt-w"><span class="hmt-dot"></span>Hold Me Tight weekend</li>
+      <li><span class="hmt-dot"></span>Session 2</li>
+      <li><span class="hmt-dot"></span>Session 3</li>
+      <li><span class="hmt-dot"></span>Session 4</li>
+    </ol>
+
+    <ul class="hmt-steps">
+      <li><b>One session before the workshop</b>So we can map your cycle together and you arrive knowing exactly what you're there to heal.</li>
+      <li><b>Three sessions afterwards</b>So you can take what you learned off the page and into your lives. Your kitchen. Your bedroom. Those hard conversations you keep putting off.</li>
+    </ul>
+
+    <p>Couples who do this get so much more from the workshop.</p>
+    <p class="hmt-close">Not because the weekend isn't enough. Because love is built in the ordinary Tuesdays that come after it.</p>
+
+    <div class="hmt-offer">
+      <p class="hmt-what">Four private couples sessions</p>
+      <p class="hmt-price">$1,000<small>NZD</small></p>
+      <p class="hmt-sub">One session before, three after.</p>
+      <a class="hmt-yes" href="#yes">Yes, add my four sessions</a>
+      <a class="hmt-no" href="#no">No thanks, just the workshop</a>
+    </div>
+
+    <p class="hmt-sign">With a big warm hug, Tarisha</p>
+  </div>
+</div>
+</section>
+
+<section class="band paste">
+  <div class="bar">
+    <div>
+      <h2>Paste into ThriveCart</h2>
+    </div>
+    <button class="copy" id="copy" type="button">Copy HTML</button>
+  </div>
+  <p>Add a Custom HTML element to your upsell page and paste this in. Then set the button's link to ThriveCart's accept-upsell link and the small link to the decline link.</p>
+  <pre><code id="code"></code></pre>
+  <p class="note">The fonts load from Google Fonts, the same as your website. If ThriveCart strips the first line, the card still looks good in Georgia until you add Marcellus and Lora in its font settings.</p>
+</section>
+
+<script>
+{
+  const fonts = '<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">';
+  const css = document.getElementById('hmt-css').outerHTML;
+  const card = document.getElementById('hmt-card').outerHTML.replace(' id="hmt-card"', '');
+  const snippet = fonts + '\n' + css + '\n' + card;
+  const code = document.getElementById('code');
+  code.textContent = snippet;
+  const btn = document.getElementById('copy');
+  btn.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(snippet); btn.textContent = 'Copied'; }
+    catch (e) {
+      const r = document.createRange(); r.selectNodeContents(code);
+      const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+      btn.textContent = 'Selected, press Ctrl+C';
+    }
+    setTimeout(() => { btn.textContent = 'Copy HTML'; }, 2200);
+  });
+  for (const a of document.querySelectorAll('.hmt a')) a.addEventListener('click', e => e.preventDefault());
+}
+</script>
+</body>
+</html>
