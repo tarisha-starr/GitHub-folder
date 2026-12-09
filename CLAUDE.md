@@ -30,6 +30,12 @@ ivory #FBF7EE, soft panel #F6F4F1; Marcellus headings, Lora body. Never the old 
    LinkedIn profile, TikTok). Reachable through the Zapier connector: Buffer
    "New Sent Item" (`buffer_new_sent_item`) per channel shows what actually went out,
    including Instagram posts made outside Buffer.
+2a. **Zapier direct posting (one-off posts, 9 Dec 2026).** The Zapier connector's
+   "Instagram for Business" (Publish Photo(s), up to 10 images as a carousel) reaches
+   @couples_therapy_retreats ("Couples Therapy & Retreats") and @tarishatourok; its
+   "Facebook Pages" (Create Page Post, up to 10 photos) reaches the Couples Therapy &
+   Retreats New Zealand page and the SERW page. Images go in as public URLs (raw GitHub
+   links pinned to a commit work). First used for the cycle carousel in `content/carousel/`.
 3. **Notion: where Tarisha approves.** "A Radiant Woman / Social Media" (Master Posting
    Calendar database, SERW "... to review" pages) and "Couples Therapy / Social Media"
    (couples "... to review" pages). Only rows she has approved go into the queues.
