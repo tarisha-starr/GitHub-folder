@@ -69,5 +69,6 @@ Never report from one source alone. Give her links for everything she needs to r
 - TikTok carries both brands (Tarisha, 8 Dec 2026): SERW reels from `clips.json` and new couples
   reels from `couples_reel.json`, through Buffer. Couples reels that are also in the SERW
   rotation stay on the couples Facebook page only, so nothing goes out twice.
+- Couples carousels, cards and slides: the bottom line of every slide is the website only, `couplestherapy.co.nz` (a slide number may sit beside it). Never "Tarisha · Sex & Relationship Therapist" or a section label there.
 - Voice: `content/style_guide.md`. No dashes, contractions, UK/NZ spelling, and never
   the word "real".
