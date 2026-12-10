@@ -74,7 +74,7 @@ Never report from one source alone. Give her links for everything she needs to r
 - The same reel shouldn't go to both brands' accounts with the same caption.
 - TikTok carries both brands (Tarisha, 8 Dec 2026): SERW reels from `clips.json` and new couples
   reels from `couples_reel.json`, through Buffer. Couples reels that are also in the SERW
-  rotation stay on the couples Facebook page only, so nothing goes out twice.
+  rotation stay off TikTok, so nothing goes out twice there. Couples reels go to @couples_therapy_retreats on Instagram too (Tarisha, 10 Dec 2026): all approved reels in `couples_reel.json`, including ones in the SERW rotation (they carry the couples caption there), one a day in queue order, in their own lane separate from the Facebook page (`ig_reel_lane` in `src/post_couples.py`).
 - Couples carousels, cards and slides: the bottom line of every slide is the website only, `couplestherapy.co.nz` (a slide number may sit beside it). Never "Tarisha · Sex & Relationship Therapist" or a section label there.
 - Voice: `content/style_guide.md`. No dashes, contractions, UK/NZ spelling, and never
   the word "real".
