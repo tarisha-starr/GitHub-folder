@@ -17,7 +17,7 @@ for one page, copied from the live site with only these fields added:
 
 What was added:
 
-- `performer`: Tarisha Tourok (linked to the site's `#tarisha` Person) and Mark.
+- `performer`: Tarisha Tourok (linked to the site's `#tarisha` Person) and Mark Hastings.
 - Hold Me Tight early bird offer: `validFrom` 2026-10-19 (the day the page went live).
 
 ## To apply
