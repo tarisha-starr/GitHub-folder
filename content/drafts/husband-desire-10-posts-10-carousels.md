@@ -261,7 +261,7 @@ Once you can see the dance, you can stop dancing it.
 
 ### Carousel 4: Stop waiting to be in the mood
 
-**Slide 1:** Waiting to "be in the mood"? You could be waiting forever.
+**Slide 1:** Still waiting to feel like it before you start? Here's why that's backwards.
 
 **Slide 2:** There are two kinds of desire. Spontaneous: it just shows up. Responsive: it shows up once things get going.
 
